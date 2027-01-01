@@ -39,8 +39,8 @@
 
 <table align="center">
   <tr>
-    <td width="30%"><b><a href="https://github.com/zg0ul/personal-knowledge-mcp">Personal knowledge MCP</a></b><br><sub>AI tooling, 2026</sub></td>
-    <td>Claude, ChatGPT and Codex read my notes over MCP and propose edits as pull requests I review. OAuth 2.1 with PKCE, self-hosted.</td>
+    <td width="30%"><b><a href="https://github.com/zg0ul/foliosail">Personal knowledge MCP</a></b><br><sub>AI tooling, 2026</sub></td>
+    <td>Claude, ChatGPT and Codex read my notes over MCP and <a href="https://zg0ul.com/projects/personal-knowledge-mcp">propose edits as pull requests</a> I review. OAuth 2.1 with PKCE, self-hosted.</td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/zg0ul/student-attendance-tracker">QR attendance</a></b><br><sub>Web, 2026</sub></td>
@@ -48,11 +48,11 @@
   </tr>
   <tr>
     <td><b><a href="https://github.com/zg0ul/searchable-images">Searchable Images</a></b><br><sub>AI, 2025</sub></td>
-    <td>Upload a photo, Gemini Vision tags its objects, scenes and colours, and you find it again in plain language.</td>
+    <td>Upload a photo, <a href="https://zg0ul.com/projects/searchable-images">Gemini Vision tags its objects, scenes and colours</a>, and you find it again in plain language.</td>
   </tr>
   <tr>
     <td><b><a href="https://github.com/zg0ul/graduation-project">Wall-climbing robot</a></b><br><sub>Hardware, 2025</sub></td>
-    <td>A robot that climbs walls and finds cracks: ESP32-CAM, TensorFlow and OpenCV. My capstone.</td>
+    <td>A <a href="https://zg0ul.com/projects/wallcrawler">robot that climbs walls and finds cracks</a>: ESP32-CAM, TensorFlow and OpenCV. My capstone.</td>
   </tr>
   <tr>
     <td><b>SimTrAI</b><br><sub>Award, 2023</sub></td>
